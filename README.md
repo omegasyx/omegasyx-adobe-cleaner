@@ -14,7 +14,7 @@ It **shows you everything it found first** and deletes nothing until you type `Y
 
 ## How to use it
 
-1. Download `OmegaSyx-Adobe-Cleaner.bat`.
+1. Download `OmegaSyx-Adobe-Cleaner.bat` from the [Releases page](https://github.com/omegasyx/omegasyx-adobe-cleaner/releases/latest).
 2. Right-click it and choose **Run as administrator**.
 3. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. Windows does this for any batch file it doesn't recognise.
 4. Read the list it shows. If it looks right, type `YES` and press Enter.
